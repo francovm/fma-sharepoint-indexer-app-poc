@@ -1,0 +1,1 @@
+"""SharePoint RAG app."""
